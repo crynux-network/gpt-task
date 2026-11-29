@@ -24,6 +24,8 @@ __all__ = [
 
 class TaskArgsInvalid(ValueError):
     def __str__(self) -> str:
+        if self.args:
+            return str(self.args[0])
         return "Task args invalid"
 
 

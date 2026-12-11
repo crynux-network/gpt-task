@@ -7,13 +7,14 @@ name = "gpt_task"
 authors = [{ name = "lukew", email = "lukew@crynux.ai" }]
 description = "A general framework to define and execute the GPT text generation task."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.14"
 classifiers = ["Programming Language :: Python :: 3"]
 version = "3.7.0"
 dependencies = [
     "numpy",
     "scipy",
     "torch>=2.12",
+    "torchvision>=0.27",
     "transformers==5.19.0",
     "transformers_stream_generator",
     "sentencepiece",
